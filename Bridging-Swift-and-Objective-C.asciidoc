@@ -1,0 +1,7 @@
+## Nullable and Nonnull (and _Nullable and _Nonnull)
+
+https://developer.apple.com/swift/blog/?id=25
+
+## Enumerations
+
+https://developer.apple.com/documentation/swift/objective-c_and_c_code_customization/grouping_related_objective-c_constants
