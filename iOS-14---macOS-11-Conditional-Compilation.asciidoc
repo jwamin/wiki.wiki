@@ -1,0 +1,17 @@
+`#if` conditional compilation 'macros' are all over the Apple SwiftUI test apps for iOS 14/macOS 11.
+
+They are used to explicitly deliver a difference user experience across platforms.
+
+```
+    @ViewBuilder var body: some View {
+        #if os(iOS)
+        content
+        #else
+        content
+            .frame(minWidth: 270, idealWidth: 300, maxWidth: 400, maxHeight: .infinity)
+            .toolbar { Spacer() }
+        #endif
+    }
+```
+
+In the above example, a frame is used to limit the width of a sidebar in macOS, but the natural sizing is delivered on iOS.
